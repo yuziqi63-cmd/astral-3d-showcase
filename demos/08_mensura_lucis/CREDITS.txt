@@ -1,0 +1,44 @@
+追上一束光 · MENSURA LUCIS
+
+地球海岸线由 Natural Earth 1:110m 陆地矢量数据投影，公有领域。
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Noto Serif SC 和 Cormorant Garamond 字体子集，许可见 fonts 目录。Three.js 许可见 Three-LICENSE.txt。
+
+计量依据与历史说明
+
+# 《追上一束光》史料与数字核查
+
+收到的制作说明提到「第 3 节事实锁定表」，正文没有附表。表内缺项按原始出版物、机构史料和物理教学资料补齐。下列中文短题供画面辨识，均为工作译名。长题名可在卡片上节录，片尾保留中文短题。第一至五章的书目另见[巴黎天文台光速史及原始文献索引](https://celerite.observatoiredeparis.psl.eu/)。
+
+## 七份主要文献
+
+| 画面年份和地点 | 署名与工作译名 | 原题或可检索的节题 | 出版依据 |
+| --- | --- | --- | --- |
+| 1638 · 莱顿 | 伽利略《两门新科学》 | *Discorsi e dimostrazioni matematiche intorno à due nuove scienze attenenti alla mecanica & i movimenti locali* | [格拉纳达大学馆藏原版影印，题页及第一天](https://www.ugr.es/~physicaadlitteram/Galileo/N0003354_PDF_1_330.pdf)，莱顿，Elsevirii，1638。出版商亦写作 Elzevir。 |
+| 1676 · 巴黎 | 罗默《论光的运动》 | *Démonstration touchant le mouvement de la lumière trouvé par M. Römer* | [巴黎天文台所列期刊记录](https://celerite.observatoiredeparis.psl.eu/)，*Journal des Sçavans*，1676 年 12 月 7 日，第 233–236 页。署名指该项发现的报告人。 |
+| 1728 · 伦敦 | 布拉德雷《恒星新运动》 | *An Account of a New Discovered Motion of the Fix’d Stars* | [致皇家学会的信，原题节录](https://doi.org/10.1098/rstl.1727.0064)，*Philosophical Transactions*，第 35 卷，第 637–661 页。沿用巴黎天文台书目年份。 |
+| 1849 · 巴黎地区 | 斐索《光速实验》 | *Sur une expérience relative à la vitesse de propagation de la lumière* | [法国科学院原文](https://www.academie-sciences.fr/pdf/dossiers/Fizeau/Fizeau_pdf/CR1849_p90.pdf)，*Comptes rendus*，1849 年，第 29 卷，第 90–92 页。 |
+| 1862 · 巴黎 | 傅科《光速的实验测定》 | *Détermination expérimentale de la vitesse de la lumière, parallaxe du Soleil* | [巴黎天文台书目及原文入口](https://celerite.observatoiredeparis.psl.eu/)，*Comptes rendus*，1862 年，第 55 卷，第 501–503 页。 |
+| 1926 · 威尔逊山 | 迈克耳孙《两山间的光速测量》 | *Measurement of the Velocity of Light Between Mount Wilson and Mount San Antonio* | [原文扫描](https://supernovae.in2p3.fr/~llg/Enseignements/Agregation/Relativite/biblio/Michelson-1927-Speed-of-Light--1927ApJ....65....1M.pdf)，*The Astrophysical Journal*，1927 年 1 月，第 65 卷，第 1–22 页。实验与发表年份不同。 |
+| 1983 · 巴黎 | 国际计量大会《米的定义》 | *Definition of the metre* | [国际计量局所载第 17 届大会第 1 号决议](https://www.bipm.org/en/-/resolution-cgpm-17-1)，1983 年。[大会会议记录](https://www.bipm.org/documents/20126/17314988/CGPM17.pdf/7a00a9b7-7106-65f2-4cf9-95a733ceb473)可核对会址。 |
+
+## 数字如何读
+
+**开头与片尾**　按 [NASA 地球资料](https://science.nasa.gov/earth/facts/)的赤道直径换算，光在真空中一秒行程约等于地球赤道周长的 7.5 倍。绕地球的线是距离比喻。日地距离有变化，阳光到地球平均约 8 分 20 秒，见 [NIST 对太阳辐射传播时间的说明](https://www.nist.gov/blogs/taking-measure/how-extreme-ultraviolet-light-helps-give-us-smarter-smartphones-and-stronger)。1638 至 1983 相隔 345 年，起点取提灯方案的出版年。
+
+**一 · 提灯**　莱顿为出版地。[第一天对话节选](https://pulfrich.siu.edu/Pulfrich_Pages/lit_nonp/pers_eqn/1638_Galileo/art_t.pdf)记载隔开距离后相互揭灯的方法。约 0.00001 秒是按题设安排的光往返时间示例，不能标成实测记录。[视觉反应时间教学实验](https://serc.carleton.edu/files/sp/library/uncertainty/reaction_time_ruler_drop.pdf)给出年轻人约 0.2 秒的参考量级。二者之比约为两万，个体和动作条件会影响结果。无法求出可靠速度，只标问号。
+
+**二 · 木卫一**　罗默据木卫一进出木星阴影的时刻变化，推算光跨越地球轨道直径约需 22 分钟。学术细节见 [Optica 专文](https://www.optica-opn.org/home/articles/volume_20/issue_7/features/ole_r%C3%B8mer_and_the_speed_of_light/)。这一时差是从多次观测推算的总量，不能给每一次食都加上 22 分钟。数值估算属于惠更斯。[约翰斯·霍普金斯大学实验课讲义](https://advlabwiki.johnshopkins.edu/images/SpeedOfLightOverview_2018.pdf#page=2)引用《光论》的保守估计，取古长度单位托瓦兹约合两米，得约 220,000 km/s。[斯特拉斯堡大学讲义](https://physiquepourtous.unistra.fr/wp-content/uploads/2024/12/Lecon-3_%C6%92.pdf#page=15)亦用此数。不同史料对轨道尺度和古制单位的折算有差异，片中取任务指定的近似值。
+
+**三 · 光行差**　[圣安德鲁斯大学所收传记](https://mathshistory.st-andrews.ac.uk/DNB/Bradley.pdf)记载在伦敦一带的观测、向皇家学会宣读的时间及太阳光约 8 分 12 秒的历史推算。1728 取发现和文献纪年，宣读在次年。按[巴黎天文台的科普解释](https://celerite.observatoiredeparis.psl.eu/)，年周光行差最大约 20.5 角秒，当时资料对应速度约 301,000 km/s。倾角为放大示意。三项分别表述，避免把现今日地距离除以当时估计的传播时间直接写作这个结果。
+
+**四 · 齿轮**　[斐索原文第 92 页](https://www.academie-sciences.fr/pdf/dossiers/Fizeau/Fizeau_pdf/CR1849_p90.pdf#page=4)给出叙雷讷到蒙马特约 8,633 米、720 齿、首次消光约每秒 12.6 圈。等宽齿槽转过半个齿距，时间约 1 ÷ (2 × 720 × 12.6) 秒，即约 1/18,144 秒。往返约 17,266 米，按这组近似输入相除得到约 313,000 km/s。该数是当场演算值。原文另报多次观测的古制单位均值，[巴黎天文台](https://celerite.observatoiredeparis.psl.eu/)将那个均值折为约 315,000 km/s。发布时应区分两种算法。
+
+**五 · 转镜**　[巴黎高师物理试题第 5 页](https://www.ens.psl.eu/IMG/file/internationale/2007/Sciences/Sujets_Physique_SIS.pdf#page=5)在同一装置模型中列出约每秒 800 圈和约 0.7 毫米的像移。[巴黎天文台实物介绍](https://artsandculture.google.com/asset/apparatus-for-measuring-the-speed-of-light/MQFI5A2gIBmZLQ?hl=en)记载约 298,000 km/s。仅凭转速与像移不能唯一求出光速，还需要已知光路和成像几何。
+
+**六 · 两山**　[原文摘要及测量结果](https://supernovae.in2p3.fr/~llg/Enseignements/Agregation/Relativite/biblio/Michelson-1927-Speed-of-Light--1927ApJ....65....1M.pdf)列出多种转镜的观测。八面镜为其中一种。单程约 35 公里，约 299,796 km/s 为综合后折算到真空的结果。与定义值的中心数值差为 299,796 − 299,792.458 = 3.542 km/s，故可说相差不到 4 公里每秒。这是两数之差，不能当成仪器不确定度。
+
+**七 · 定义**　[国际计量局决议](https://www.bipm.org/en/-/resolution-cgpm-17-1)以光在真空中 1/299,792,458 秒内走过的路程定义 1 米，因而真空光速的 SI 数值固定为精确的 299,792,458 m/s。实验仍可检验传播规律。图中从 1676 开始有五次历史估计和一次精确定义，提灯问号没有纵坐标。光速标尺以 km/s 为单位，定义点对应 299,792.458 km/s。放大数字切换成 m/s 时须标明单位。
+
+**米原器**　[国际计量局的米定义沿革](https://www.bipm.org/en/history-si/metre)说明 1889 年铂铱米原器与 1983 年定义之间还经历过光谱线定义。金属尺化作光束是跨时代的意象。根据 [NIST 米原器介绍](https://www.nist.gov/si-redefinition/meter)及[美国标准局通告第 332 号图一](https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular332.pdf#page=6)，原器采用改良 X 形截面，在两端中性面上刻有细线，以两端规定刻线间距表示长度。
