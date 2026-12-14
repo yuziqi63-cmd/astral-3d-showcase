@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MENSURA LUCIS · 追上一束光七幕 3D 光学博物馆</title>
+<meta property="og:title" content="MENSURA LUCIS · 追上一束光七幕 3D 光学博物馆">
+<meta property="og:image" content="../og.jpg">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100dvh;overflow:hidden;background:#050608;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+iframe{width:100%;height:100%;border:0;display:block;background:#050608}
+.fab{
+  position:fixed;right:16px;bottom:16px;z-index:50;
+  display:flex;align-items:center;gap:8px;
+  background:rgba(12,14,20,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border:1px solid rgba(235,197,140,.45);border-radius:999px;padding:6px 8px 6px 14px;
+  box-shadow:0 10px 30px rgba(0,0,0,.55);color:#f5efe6;font-size:12.5px;
+}
+.fab a.buy{
+  background:linear-gradient(110deg,#f5d7a8,#d19e5c);color:#1b1206;
+  text-decoration:none;font-weight:800;padding:5px 12px;border-radius:999px;font-size:12px;
+}
+.fab a.more{color:#cbbfa8;text-decoration:none;font-size:12px;padding:0 6px}
+.fab a.more:hover{color:#fff}
+.fab button.x{background:none;border:0;color:#8e96a4;cursor:pointer;font-size:14px;padding:0 4px}
+</style>
+</head>
+<body>
+<iframe src="../demos/08_mensura_lucis/index.html" title="MENSURA LUCIS · 追上一束光七幕 3D 光学博物馆" allow="autoplay; fullscreen; clipboard-write"></iframe>
+<div class="fab" id="fab">
+  <span>✦ 纯单文件 3D 网页实机运行</span>
+  <a class="buy" href="https://www.goofish.com/item?id=1105972559323" target="_blank" rel="noopener">获取源码 (¥27 全套)</a>
+  <a class="more" href="https://www.goofish.com/item?id=1108065877193" target="_blank" rel="noopener">Prompt ¥7.9</a>
+  <button class="x" onclick="document.getElementById('fab').remove()" title="隐藏浮标">×</button>
+</div>
+</body>
+</html>
